@@ -11,8 +11,8 @@ import os
 
 FORMULA = (
     "FORMULA (swap brackets): Studio photo of "
-    "[PRODUCT: colour/material/finish], front-on, centred, "
-    "75% of square frame, headroom above; "
+    "[PRODUCT: colour/material/finish], centred, "
+    "75% of square frame, headroom above for text; "
     "BACKGROUND seamless matte [warm-white] sweep+surface, "
     "no horizon; "
     "LIGHTING large softbox 45° upper-left, fill right, "
@@ -23,8 +23,8 @@ FORMULA = (
 )
 
 EXAMPLE = (
-    "EXAMPLE: coral silicone earbuds case, front-on, centred, "
-    "75% of square frame, headroom above; "
+    "EXAMPLE: coral silicone earbuds case, centred, "
+    "75% of square frame, headroom above for text; "
     "seamless matte warm-white sweep+surface, no horizon; "
     "large softbox 45° upper-left, fill right, rim behind, "
     "shadow lower-right, no glare; "
